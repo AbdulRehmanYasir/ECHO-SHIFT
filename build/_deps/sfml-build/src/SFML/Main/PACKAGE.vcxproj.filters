@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\L1F25BSAI0080\ECHO-SHIFT\build\CMakeFiles\2f54a2780dcd4daa1ae7b51c3e843cb8\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{61BBF567-F83C-30DD-AC5A-E35928866184}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

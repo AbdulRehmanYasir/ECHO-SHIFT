@@ -1,0 +1,31 @@
+Start testing: Jan 01 16:12 Pakistan Standard Time
+----------------------------------------------------------
+1/1 Testing: solve
+1/1 Test: solve
+Command: "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/Release/solve.exe"
+Directory: C:/Users/L1F25BSAI0080/ECHO-SHIFT
+"solve" start time: Jan 01 16:12 Pakistan Standard Time
+Output:
+----------------------------------------------------------
+PASS empty recording refused
+PASS echo created
+PASS player returned to start
+PASS LEVEL 01: AWAKENING
+PASS empty recording refused
+PASS echo created
+PASS player returned to start
+PASS LEVEL 02: REFLECTION
+PASS empty recording refused
+PASS echo created
+PASS player returned to start
+PASS LEVEL 03: DISTORTION
+PASS level 1 needs the echo
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"solve" end time: Jan 01 16:12 Pakistan Standard Time
+"solve" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 01 16:12 Pakistan Standard Time

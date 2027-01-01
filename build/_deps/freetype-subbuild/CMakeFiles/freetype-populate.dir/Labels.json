@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/freetype-populate"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/eb204e462661f054c66679024844dd02/freetype-populate.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/b290f6aa8fcc4e89d2fa132c3f297d54/freetype-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/L1F25BSAI0080/ECHO-SHIFT/build/_deps/freetype-subbuild/CMakeFiles/c0a19e2e177e6bde8916ed9e4ddf4e27/freetype-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"freetype-populate"
+		],
+		"name" : "freetype-populate"
+	}
+}
