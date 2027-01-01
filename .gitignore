@@ -1,0 +1,5 @@
+build/
+.vs/
+.vscode/ipch/
+*.user
+*.suo
